@@ -1,0 +1,19 @@
+h1 {
+    font-size: 64px;
+    color:cornflowerblue; 
+}
+
+#education {
+    font-size: 36px;
+}
+
+.header {
+    background-color: #e2e2e2;
+    font-size: 48px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+a:hover {
+    color: cornflowerblue;
+}
